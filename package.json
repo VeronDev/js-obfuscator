@@ -1,0 +1,13 @@
+{
+  "name": "js-obfuscator",
+  "version": "1.0.0",
+  "description": "JavaScript obfuscator for Termux",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "js-confuser": "^2.0.0"
+  }
+}
